@@ -18,7 +18,7 @@ Instead of manually performing every task, you can tell V.E.D.A. what you want t
 
 ### Examples
 
-```text
+```
 Open WhatsApp
 
 Open Chrome
@@ -38,9 +38,9 @@ Type this message
 Take a screenshot
 
 Open Settings
-
+```
 V.E.D.A. can understand natural-language requests and use the appropriate computer tools to perform supported actions.
-
+---
 🧠 AI Capabilities
 
 V.E.D.A. is designed around an AI-agent architecture.
