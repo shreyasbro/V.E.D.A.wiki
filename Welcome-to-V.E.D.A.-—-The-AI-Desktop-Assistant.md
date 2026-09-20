@@ -188,6 +188,7 @@ Describe what happened.
 Include the V.E.D.A. version.
 Include relevant logs or screenshots when possible.
 Do not include API keys, passwords, or other private information.
+
 🔒 Security Issues
 ---
 Do not publicly post sensitive security vulnerabilities in GitHub Issues.
@@ -223,6 +224,7 @@ Troubleshooting
 Developer Documentation
 Android / Mobile
 FAQ
+
 📄 License
 ---
 V.E.D.A. is distributed under the Apache License 2.0.
